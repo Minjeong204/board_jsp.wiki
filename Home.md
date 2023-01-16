@@ -5,6 +5,11 @@
 ## 요구사항 명세서
 ![게시판 개인 포트폴리오_복사본-005 (1)](https://user-images.githubusercontent.com/97210509/212601229-6fa37753-6ce2-4bfa-81ae-516fa4f86353.png)
 
+##다이어그램
+
+# 클래스 다이어그램
+![image](https://user-images.githubusercontent.com/97210509/212601826-2b2fc791-41bb-4a5b-994d-72d6cd28a2a2.png)
+
 ## 화면 목록
 #  게시물 리스트(게시판)
 ![image](https://user-images.githubusercontent.com/97210509/212600129-fa69c186-e5a9-45aa-8567-ae4c008c35fa.png)
