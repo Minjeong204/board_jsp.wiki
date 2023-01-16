@@ -4,7 +4,7 @@
 
 ## 화면 목록
 #  게시물 리스트(게시판)
-![image](https://user-images.githubusercontent.com/97210509/212599817-91f9ef19-63a1-4289-9ce9-345759d1448d.png)
+![image](https://user-images.githubusercontent.com/97210509/212600129-fa69c186-e5a9-45aa-8567-ae4c008c35fa.png)
 
 # 게시물 자세히 보기
 ![image](https://user-images.githubusercontent.com/97210509/212599953-f9921765-3af7-4762-8b2f-6e0c526a9856.png)
