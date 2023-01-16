@@ -7,7 +7,7 @@
 
 ## 다이어그램
 
-# 클래스 다이어그램
+### 클래스 다이어그램
 ![image](https://user-images.githubusercontent.com/97210509/212601826-2b2fc791-41bb-4a5b-994d-72d6cd28a2a2.png)
 
 ## 화면 목록
