@@ -9,3 +9,7 @@
 # 게시물 자세히 보기
 ![image](https://user-images.githubusercontent.com/97210509/212599953-f9921765-3af7-4762-8b2f-6e0c526a9856.png)
 
+# 글쓰기 화면
+![image](https://user-images.githubusercontent.com/97210509/212600213-b04e58fb-9da6-41ea-bbfc-97454ae7509d.png)
+
+
