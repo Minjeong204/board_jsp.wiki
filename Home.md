@@ -15,4 +15,8 @@
 # 글쓰기 화면
 ![image](https://user-images.githubusercontent.com/97210509/212600213-b04e58fb-9da6-41ea-bbfc-97454ae7509d.png)
 
+# 회원조회 화면
+![image](https://user-images.githubusercontent.com/97210509/212601396-433fe9ac-3da1-4c88-8286-f2685f5c5406.png)
+
+
 
